@@ -45,7 +45,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1 
-This shows a Conversion with valid data
+*This shows a Conversion with valid data*
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP01%20Distance%20Convertor.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
