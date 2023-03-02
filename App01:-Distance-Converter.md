@@ -45,7 +45,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1
-Screen shots showing that the outstanding features are working
+Screen shots shows conversion with valid data
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Working%20.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
