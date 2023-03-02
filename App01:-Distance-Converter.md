@@ -44,8 +44,8 @@ Only one of the the following features is required to achieve an outstanding app
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
-### Screen Shot 1 
-*This shows a Conversion with valid data*
+### Screen Shot 1
+This Screen shots shows a Conversion with valid data
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Working%20.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
