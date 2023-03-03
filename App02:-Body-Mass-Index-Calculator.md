@@ -1,4 +1,4 @@
-[# App02: Body Mass Index Calculator
+# App02: Body Mass Index Calculator
 ## Description
 Your BMI, or Body Mass Index, is a measure of your weight compared to your height. Accurate assessments of obesity are important, as being overweight or obese significantly increases your risk of a variety of medical conditions including type 2 diabetes, heart disease and cancer.
 
@@ -49,19 +49,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should add a full class diagram here*
 ## Testing
 ### Console Screen Shots
-### Screen Shot 1
-Starting the Application.<br>
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)
-### Screen Shot 2
-Inputting values.<br>
-![Screen Shot]()
-### Screen Shot 3
-Outputting results.<br>
-![Screen Shot]()
-### Screen Shot 4
-Displaying a message to BAME groups.<br>
-![Screen Shot]()
-       
+*The student should add one or more example screen shot(s) here which shows the application from start to finish*
+1. Starting the Application
+2. Inputting values
+3. Outputting results
+4. Displaying a message to BAME groups    
+
+*Please replace this example console screen shot*    
+
+![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
@@ -89,4 +85,4 @@ Displaying a message to BAME groups.<br>
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation](https://raw.githubusercontent.com/wiki/BNU-CO453/ConsoleApps15/App02-BMI-Calculator.md)
+5. Improvement, Extension or limitation
