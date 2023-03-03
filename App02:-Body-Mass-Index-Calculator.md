@@ -57,11 +57,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
  
 ### Screen Shot 1
 Shows Working application with metric units.
-![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Console%20ss2.png) 
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Working.png) 
 
 ### Screen Shot 2
 Shows the result of entering an invalid metric numbers.
-![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Console%20ss2.png) 
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Invalid%20metric%20Number.png) 
  
 ### Screen Shot 3
 Shows Working application with imperial units.
@@ -69,11 +69,11 @@ Shows Working application with imperial units.
 
 ### Screen Shot 4
 Shows the result of entering an invalid imperial numbers.
-![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Console%20ss.png)
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Invalid%20imperial%20number.png)
 
 ### Screen Shot 5
 Shows the result of entering an invalid choice.
-![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Console%20ss.png)
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Invalid%20Choice.png)
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
