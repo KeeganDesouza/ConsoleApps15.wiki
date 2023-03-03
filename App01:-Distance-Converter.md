@@ -54,7 +54,7 @@ and the system display a sensible error message and prompts the user again.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP01%20Distance%20Convertor.png)
 ### Screen Shot 3
 Screen shots shows that the conversions are valid and working.
-![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Working%20.png)
+![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20output%201.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Outstanding%20feature.png)
