@@ -50,16 +50,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Testing
 ### Console Screen Shots
 ### Screen Shot 1
-Starting the Application.
+Starting the Application.<br>
 ![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)
 ### Screen Shot 2
-Inputting values.
+Inputting values.<br>
 ![Screen Shot]()
 ### Screen Shot 3
-Outputting results.
+Outputting results.<br>
 ![Screen Shot]()
 ### Screen Shot 4
-Displaying a message to BAME groups .
+Displaying a message to BAME groups.<br>
 ![Screen Shot]()
        
 
