@@ -98,7 +98,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Centimeters to Miles | Centimeters = 2.0 |1.2427e-5  |NO  |NO |
 | 04 | Centimeters to Kilometers | Centimeters = 2.0 |2e-05  |2e-05  |Ok |
 | 05 | Centimeters to Milimeters | Centimeters = 2.0 |20  |20  |Ok |
-
 | 06 | Feet to Centimeters | feet = 0.0656167979  | 2.0 |2.0  |Ok |
 | 07 | Metres to Centimeters | Metres = 0.02   | 2.0 |2.0  |Ok |
 | 08 | Miles to Centimeters | Miles = 1.2427e-5  | 2.0 |2.0  | |Ok
@@ -115,7 +114,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Centimeters to Milimeters | Centimeters = 2.0 |  |  |Ok |
 | 06 | Feet to Centimeters | feet =  | 2.0 |2.0  |Ok |
 | 07 | Metres to Centimeters | Metres =  | 2.0 |2.0  |Ok |
-| 08 | Miles to Centimeters | Miles =  | 2.0 |2.0  | |Ok
+| 08 | Miles to Centimeters | Miles =  | 2.0 |2.0  |Ok |
 | 09 | Kilometers to Centimeters | Kilometers =  | 2.0 |2.0  |Ok |
 | 10 | Milimeters to Centimeters | Milimeters =  | 2.0 |2.0  |Ok |
 
