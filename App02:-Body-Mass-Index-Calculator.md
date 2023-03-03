@@ -93,6 +93,6 @@ Shows the result of entering an invalid choice.
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvements, could have created an mobile app version of this BMI.
 2. Improvement, could have added a loop to allow the user to run the BMI again.
-3. limitations, due to using dericks console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters.
+3. limitations, due to using dericks console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output.
 4. Extension could have created my own console.helpers to make the app more robust.
-5. Improvement, could have refactored my app even more.
+5. Improvement, could have refactored my code to make it even easier to understand.
