@@ -83,15 +83,14 @@ Shows the result of entering an invalid choice.
 ### Black Box tests for Metric Unit (height:Cm, Weight:Kg)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 162.5, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 162.5, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Healthy min | height = 154.9, weight = 45.5  | BMI = 18 |  |  |
+| 01 | Underweight min | height = 162.5, weight = 45.5 | BMI = 17 | 17  |  |
+| 02 | Underweight max | height = 162.5, weight = 47.1 | BMI = 18 | 18 |  |
+| 03 | Healthy min | height = 154.9, weight = 45.5  | BMI = 18 | 18  |  |
 | 04 | Healthy max | height = 154.9, weight = 59.1 | BMI = 24 |  |  |
 | 05 | Overweight min | height = 157.4, weight = 63.6  | BMI = 25  |  |  |
 | 06 | Overweight max | height = 157.4, weight = 72.7 | BMI = 29  |  |  |
 | 05 | Obese1 min | height = 152.4, weight = 70.5  | BMI = 30  |  |  |
 | 06 | Obese1 max | height = 152.4, weight = 79.5 | BMI = 34  |  |  |
-
 | 09 | Obese2 min | height = 154.9, weight = 84.1 | BMI = 35 |  |  |
 | 10 | Obese2 max | height = 154.9, weight = 95.5 | BMI = 39  |  |  |
 | 11 | Obese3 min | height = 152.4, weight = 93.2 | BMI = 40 |  |  |
