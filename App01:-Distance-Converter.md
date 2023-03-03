@@ -102,7 +102,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Miles to Kilometers | Miles = 2.0 |3.21870  |3.21870  |Ok |
 | 04 | Miles to Centimeters | Miles = 2.0 |321870  |321870  |Ok |
 | 05 | Miles to Milimeters | Miles  = 2.0 |3218700  |3218700  |Ok |
-
 | 06 | Feet to Miles | Feet = 10560  | 2.0 |2.0  |Ok |
 | 07 | Meters to Miles | Meters = 3218.70   | 2.0 |2.0  |Ok |
 | 08 | Kilometers to Miles | Kilometers = 3.21870  | 2.0 |2.0  |Ok |
