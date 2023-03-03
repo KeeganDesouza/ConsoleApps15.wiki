@@ -52,7 +52,7 @@ Entering an invalid distance.
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
-Screen shots shows that the conversions are Invalid and not working.
+Screen shots shows.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20output%201.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working.
