@@ -1,4 +1,4 @@
-# App02: Body Mass Index Calculator
+[# App02: Body Mass Index Calculator
 ## Description
 Your BMI, or Body Mass Index, is a measure of your weight compared to your height. Accurate assessments of obesity are important, as being overweight or obese significantly increases your risk of a variety of medical conditions including type 2 diabetes, heart disease and cancer.
 
@@ -89,4 +89,4 @@ Displaying a message to BAME groups.<br>
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+5. Improvement, Extension or limitation](https://raw.githubusercontent.com/wiki/BNU-CO453/ConsoleApps15/App02-BMI-Calculator.md)
