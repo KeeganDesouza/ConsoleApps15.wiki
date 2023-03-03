@@ -41,7 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 *This is my own activity or use case diagram representing how my app is supposed to work.*
 ![Activity Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20chart.png)
 ### Class Diagram
-*Unable to create class diagram for app01*
+*Unable to create class diagram for app01 due to visual studio not allowing me to*
 
 ## Required Screen Shots
 ### Screen Shot 1
