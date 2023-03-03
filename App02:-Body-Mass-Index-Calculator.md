@@ -80,7 +80,7 @@ Shows the result of entering an invalid choice.
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
-### Black Box tests for Metric Unit
+### Black Box tests for Metric Unit(height>Cm, Weight>Kg
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
