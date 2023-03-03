@@ -74,14 +74,7 @@ Shows the result of entering an invalid imperial numbers.
 ### Screen Shot 5
 Shows the result of entering an invalid choice.
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02%20Invalid%20Choice.png)
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
+            
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -97,8 +90,8 @@ Shows the result of entering an invalid choice.
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvements, could have created an mobile app version of this BMI.
+2. Improvement, could have added a loop to allow the user to run the BMI again.
+3. limitations, due to using dericks console.helpers if a user entered a -5 it would still carry on with the app 
+4. Extension could have created my own console.helpers to make the app more robust.
+5. Improvement, could have refactored my app even more.
