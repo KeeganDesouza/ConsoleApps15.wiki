@@ -41,7 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 *This is my own activity or use case diagram representing how my app is supposed to work.*
 ![Activity Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20chart.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+*Unable to create class diagram for app01*
 
 ## Required Screen Shots
 ### Screen Shot 1
@@ -154,7 +154,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat  | Ok |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation. |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation it does work with - numbers however special character input get an error message & repeat. |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat |Ok|
 
 ## Evaluation
