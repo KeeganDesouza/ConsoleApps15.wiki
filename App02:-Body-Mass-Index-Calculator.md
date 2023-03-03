@@ -87,8 +87,8 @@ Shows the result of entering an invalid choice.
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 | 03 | Healthy min | height = 154.9 , weight = 45.5  | BMI = 18 |  |  |
 | 04 | Healthy max | height = 154.9 , weight = 59.1 | BMI = 24 |  |  |
-| 05 | Overweight min | height = , weight =  | BMI =  |  |  |
-| 06 | Overweight max | height = , weight =  | BMI =  |  |  |
+| 05 | Overweight min | height = 152.4 , weight = 70.5  | BMI =  |  |  |
+| 06 | Overweight max | height = 152.4 , weight =  | BMI =  |  |  |
 | 07 | Obese1 min | height = , weight =  | BMI =  |  |  |
 | 08 | Obese1 max | height = , weight =  | BMI =  |  |  |
 | 09 | Obese2 min | height = , weight =  | BMI =  |  |  |
