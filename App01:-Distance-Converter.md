@@ -128,7 +128,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 |:---:|-----|------|------|------|------|
 | 01 | Centimeters to Feet | Centimeters = 2.0 |0.0656167979  |0.0656167979  |Ok |
 | 02 | Centimeters to Meters | Centimeters = 2.0 |0.02  |0.02  |Ok |
-| 03 | Centimeters to Miles | Centimeters = 2.0 |1.2427e-5  |NO  |NO |
+| 03 | Centimeters to Miles | Centimeters = 2.0 |1.2427e-5  |1.2427e-5  |OK |
 | 04 | Centimeters to Kilometers | Centimeters = 2.0 |2e-05  |2e-05  |Ok |
 | 05 | Centimeters to Milimeters | Centimeters = 2.0 |20  |20  |Ok |
 | 06 | Feet to Centimeters | feet = 0.0656167979  | 2.0 |2.0  |Ok |
@@ -154,9 +154,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat  | Ok |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation. |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat |Ok|
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
