@@ -80,11 +80,28 @@ Shows the result of entering an invalid choice.
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
-### Black Box **OR** Unit Tests 
+### Black Box tests for Metric Unit
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Healthy min | height = , weight =  | BMI =  |  |  |
+| 04 | Healthy max | height = , weight =  | BMI =  |  |  |
+| 05 | Overweight min | height = , weight =  | BMI =  |  |  |
+| 06 | Overweight max | height = , weight =  | BMI =  |  |  |
+| 07 | Obese1 min | height = , weight =  | BMI =  |  |  |
+| 08 | Obese1 max | height = , weight =  | BMI =  |  |  |
+| 09 | Obese2 min | height = , weight =  | BMI =  |  |  |
+| 10 | Obese2 max | height = , weight =  | BMI =  |  |  |
+| 11 | Obese3 min | height = , weight =  | BMI =  |  |  |
+| 12 | Obese3 max | height = , weight =  | BMI =  |  |  |
+
+### Black Box tests for Imperial Unit
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
