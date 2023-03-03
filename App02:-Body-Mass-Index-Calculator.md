@@ -47,7 +47,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *This shows the activity diagram summarising the program activities*
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20UML%20diagram.png)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+*Unable to create class diagram for app01 due to issues with visual studio 2022.*
 ## Testing
 ### Console Screen Shots
 *This are example screen shot(s) showing the application from start to finish*
