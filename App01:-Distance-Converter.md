@@ -154,7 +154,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat  | Ok |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation it does work with - numbers however special character input get an error message & repeat. |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation it does not work with - numbers however special character input do get an error message & repeat. |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat |Ok|
 
 ## Evaluation
