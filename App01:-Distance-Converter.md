@@ -53,8 +53,8 @@ This shows a user entering an invalid number (a negative number or a number cont
 and the system display a sensible error message and prompts the user again.
 ![image](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20Distance.png)
 ### Screen Shot 3
+Screen shots shows invalid choice of distance unit.<br>
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20output%201.png)
-Screen shots shows invalid choice of distance unit.
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Outstanding%20feature.png)
