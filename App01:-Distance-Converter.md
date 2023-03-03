@@ -159,8 +159,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Limitation, created this application in a console could have created this app with graphical elements such as buttons, labels etc. 
-2. Extension, could have created a Mobile Phone App version of the distance converter.
-3. Improvement, could have created a loop to allow the user to choose the units again after the distance for their unit has been outputted.
-4. Improvement, could have refactored my code even more by using the console helpers wherever required.
-5. Improvement, Extension or limitation
+1. Improvements, could have created an mobile app version of this Distance Converter.
+2. Improvement, could have added a loop to allow the user to run the Distance Converter again.
+3. limitations, due to using dericks console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output.
+4. Extension could have created my own console.helpers to make the app more robust.
+5. Improvement, could have refactored my code to make it even easier to understand.
