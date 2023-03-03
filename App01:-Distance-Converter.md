@@ -93,6 +93,21 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box for Centimeters
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
+| 01 | Centimeters to Feet | Centimeters = 2.0 |0.0656167979  |0.0656167979  |Ok |
+| 02 | Centimeters to Meters | Centimeters = 2.0 |0.02  |0.02  |Ok |
+| 03 | Centimeters to Miles | Centimeters = 2.0 |1.2427e-5  |NO  |NO |
+| 04 | Centimeters to Kilometers | Centimeters = 2.0 |2e-05  |2e-05  |Ok |
+| 05 | Centimeters to Milimeters | Centimeters = 2.0 |20  |20  |Ok |
+
+| 06 | Feet to Centimeters | feet = 0.0656167979  | 2.0 |2.0  |Ok |
+| 07 | Metres to Centimeters | Metres = 0.02   | 2.0 |2.0  |Ok |
+| 08 | Miles to Centimeters | Miles = 1.2427e-5  | 2.0 |2.0  | |Ok
+| 09 | Kilometers to Centimeters | Kilometers = 2e-05  | 2.0 |2.0  |Ok |
+| 10 | Milimeters to Centimeters | Milimeters = 20 | 2.0 |2.0  |Ok |
+
+### Valid Black Box for Centimeters
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
 | 01 | Centimeters to Feet | Centimeters = 2.0 |  |  |Ok |
 | 02 | Centimeters to Meters | Centimeters = 2.0 |  |  |Ok |
 | 03 | Centimeters to Miles | Centimeters = 2.0 |  |  |Ok |
