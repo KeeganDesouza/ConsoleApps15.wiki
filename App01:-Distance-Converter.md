@@ -51,7 +51,6 @@ Screen shots shows that the conversions are valid and working.
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP01%20Distance%20Convertor.png)
 ### Screen Shot 3
 This Screen shots shows invalid choice of distance unit.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20output%201.png)
