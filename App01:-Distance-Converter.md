@@ -45,7 +45,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1
-Screen shots shows that the conversions are working
+Screen shots shows that the conversions are valid and working.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Working%20.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
@@ -57,7 +57,7 @@ Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20output%201.png)
 ### Screen Shot 4
-Screen shots showing that the outstanding features are working
+Screen shots showing that the outstanding features are working.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Outstanding%20feature.png)
 ## Feature Testing
 ### Unit Testing (50% of Testing)
