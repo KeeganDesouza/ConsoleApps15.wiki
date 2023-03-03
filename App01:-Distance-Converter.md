@@ -73,12 +73,36 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 02 | Feet to Miles | feet = 10560 | 2.0 |2.0  |Ok |
 | 03 | Miles to Metres | metres = 2.0 | 3218.69 |3218.68  |Ok |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |2.0  |Ok |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
-| 07 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 08 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 10 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 |6.56168  |Ok |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 |2.0  |Ok |
+
+### Valid Black Box for Kilometers
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Kilometers to Feet | Kilometers = 2.0 | 6561.68 |6561.68  |Ok |
+| 02 | Kilometers to Meters | Kilometers = 2.0 | 2000 |2000  |Ok |
+| 03 | Kilometers to Miles | Kilometers = 2.0 | 1.2427377513 |1.2427377513  |Ok |
+| 04 | Kilometers to Centimeters | Kilometers = 2.0 | 200000 |200000  |Ok |
+| 05 | Kilometers to Milimeters | Kilometers = 2.0 | 2000000 |2000000  |Ok |
+| 06 | Feet to Kilometers | feet = 6561.68 | 2.0 |2.0  |Ok |
+| 07 | Metres to Kilometers | Metres = 2000 | 2.0 |2.0  |Ok |
+| 08 | Miles to Kilometers | Miles = 1.2427377513 | 2.0 |  | |Ok
+| 09 | Centimeters to Kilometers | Centimeters = 200000 | 2.0 |  |Ok |
+| 10 | Milimeters to Kilometers | Milimeters = 2000000 | 2.0 |  |Ok |
+
+### Valid Black Box for Centimeters
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Centimeters to Feet | Centimeters = 2.0 |  |  |Ok |
+| 02 | Centimeters to Meters | Centimeters = 2.0 |  |  |Ok |
+| 03 | Centimeters to Miles | Centimeters = 2.0 |  |  |Ok |
+| 04 | Centimeters to Kilometers | Centimeters = 2.0 |  |  |Ok |
+| 05 | Centimeters to Milimeters | Centimeters = 2.0 |  |  |Ok |
+| 06 | Feet to Centimeters | feet =  | 2.0 |2.0  |Ok |
+| 07 | Metres to Centimeters | Metres =  | 2.0 |2.0  |Ok |
+| 08 | Miles to Centimeters | Miles =  | 2.0 |  | |Ok
+| 09 | Kilometers to Centimeters | Kilometers =  | 2.0 |  |Ok |
+| 10 | Milimeters to Centimeters | Milimeters =  | 2.0 |  |Ok |
 
 
 
