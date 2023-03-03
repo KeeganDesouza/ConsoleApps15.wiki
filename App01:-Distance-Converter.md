@@ -66,16 +66,6 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 *This screen shot needs replacing by the students own unit testing*
 
-### Valid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |10560  |Ok |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |2.0  |Ok |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |3218.68  |Ok |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |2.0  |Ok |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |6.56168  |Ok |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |2.0  |Ok |
-
 ### Valid Black Box for Feet
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -89,6 +79,35 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 08 | Kilometers to Feet | Kilometers = 0.0006096  | 2.0 |2.0  |Ok |
 | 09 | Centimeters to Feet | Centimeters = 60.96  | 2.0 |2.0  |Ok |
 | 10 | Milimeters to Feet | Milimeters = 609.6  | 2.0 |2.0  |Ok |
+
+### Valid Black Box for Meters
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Meters to Feet | Meters = 2.0 |6.56168  |6.56168  |Ok |
+| 02 | Meters to Miles | Meters = 2.0 |0.00124274  |0.00124274  |Ok |
+| 03 | Meters to Kilometers | Meters = 2.0 |0.002  |0.002  |Ok |
+| 04 | Meters to Centimeters | Meters = 2.0 |200  |200  |Ok |
+| 05 | Meters to Milimeters | Meters  = 2.0 |2000  |2000  |Ok |
+| 06 | Feet to Meters | Meters = 6.56168   | 2.0 |2.0  |Ok |
+| 07 | Miles to Meters | Miles = 0.00124274  | 2.0 |2.0  |Ok |
+| 08 | Kilometers to Meters | Kilometers = 0.002  | 2.0 |2.0  |Ok |
+| 09 | Centimeters to Meters | Centimeters = 200   | 2.0 |2.0  |Ok |
+| 10 | Milimeters to Meters | Milimeters = 2000  | 2.0 |2.0  |Ok |
+
+### Valid Black Box for Miles
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Miles to Feet | Miles = 2.0 |10560  |10560  |Ok |
+| 02 | Miles to Meters | Miles = 2.0 |3218.70  |3218.69  |Ok |
+| 03 | Miles to Kilometers | Miles = 2.0 |3.21870  |3.21870  |Ok |
+| 04 | Miles to Centimeters | Miles = 2.0 |321870  |321870  |Ok |
+| 05 | Miles to Milimeters | Miles  = 2.0 |3218700  |3218700  |Ok |
+
+| 06 | Feet to Miles | Feet = 10560  | 2.0 |2.0  |Ok |
+| 07 | Meters to Miles | Meters = 3218.70   | 2.0 |2.0  |Ok |
+| 08 | Kilometers to Miles | Kilometers = 3.21870  | 2.0 |2.0  |Ok |
+| 09 | Centimeters to Miles | Centimeters = 321870    | 2.0 |2.0  |Ok |
+| 10 | Milimeters to Miles | Milimeters = 3218700  | 2.0 |2.0  |Ok |
 
 ### Valid Black Box for Kilometers
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
