@@ -83,18 +83,19 @@ Shows the result of entering an invalid choice.
 ### Black Box tests for Metric Unit (height:Cm, Weight:Kg)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Healthy min | height = 154.9 , weight = 45.5  | BMI = 18 |  |  |
-| 04 | Healthy max | height = 154.9 , weight = 59.1 | BMI = 24 |  |  |
-| 05 | Overweight min | height = 152.4 , weight = 70.5  | BMI =  |  |  |
-| 06 | Overweight max | height = 152.4 , weight =  | BMI =  |  |  |
-| 07 | Obese1 min | height = , weight =  | BMI =  |  |  |
-| 08 | Obese1 max | height = , weight =  | BMI =  |  |  |
-| 09 | Obese2 min | height = , weight =  | BMI =  |  |  |
-| 10 | Obese2 max | height = , weight =  | BMI =  |  |  |
-| 11 | Obese3 min | height = , weight =  | BMI =  |  |  |
-| 12 | Obese3 max | height = , weight =  | BMI =  |  |  |
+| 01 | Underweight min | height = 162.5, weight = 45.5 | BMI = 17 |  |  |
+| 02 | Underweight max | height = 162.5, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Healthy min | height = 154.9, weight = 45.5  | BMI = 18 |  |  |
+| 04 | Healthy max | height = 154.9, weight = 59.1 | BMI = 24 |  |  |
+| 05 | Overweight min | height = 157.4, weight = 63.6  | BMI = 25  |  |  |
+| 06 | Overweight max | height = 157.4, weight = 72.7 | BMI = 29  |  |  |
+| 05 | Obese1 min | height = 152.4, weight = 70.5  | BMI = 30  |  |  |
+| 06 | Obese1 max | height = 152.4, weight = 79.5 | BMI = 34  |  |  |
+
+| 09 | Obese2 min | height = 154.9, weight = 84.1 | BMI = 35 |  |  |
+| 10 | Obese2 max | height = 154.9, weight = 95.5 | BMI = 39  |  |  |
+| 11 | Obese3 min | height = 152.4, weight = 93.2 | BMI = 40 |  |  |
+| 12 | Obese3 max | height = 152.4, weight = 97.7 | BMI = 42 |  |  |
 
 ### Black Box tests for Imperial Unit (height:feet;inches, Weight:stones;pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
