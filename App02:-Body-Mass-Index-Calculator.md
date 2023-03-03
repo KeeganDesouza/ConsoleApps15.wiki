@@ -96,7 +96,7 @@ Shows the result of entering an invalid choice.
 | 11 | Obese3 min | height = , weight =  | BMI =  |  |  |
 | 12 | Obese3 max | height = , weight =  | BMI =  |  |  |
 
-### Black Box tests for Imperial Unit
+### Black Box tests for Imperial Unit (height:feet;inches, Weight:stones;pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
