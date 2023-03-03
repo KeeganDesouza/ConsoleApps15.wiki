@@ -53,7 +53,7 @@ This should show a user entering an invalid number (a negative number or a numbe
 and the system display a sensible error message and prompts the user again.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP01%20Distance%20Convertor.png)
 ### Screen Shot 3
-This screenshot shows entering an invalid choice of distance unit If choices of distance units are 1 to 6 then entering 8 shows an error message and a repeated request for a choice pops up.
+This screenshot shows entering an invalid choice of distance unit.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Invalid%20output%201.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working.
