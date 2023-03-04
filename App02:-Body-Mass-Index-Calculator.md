@@ -99,8 +99,18 @@ Shows the result of entering an invalid choice.
 ### Black Box tests for Imperial Unit (height:feet;inches, Weight:stones;pounds)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 5'4", weight = 7 stone and 2.31 lb | BMI = 17 | 17  | OK |
+| 02 | Underweight max | height = 5'4", weight = 7 stone and 5.84 lb | BMI = 18 | 18 | OK |
+| 03 | Healthy min | height = 5'1", weight = 7 stone and 2.31 lb  | BMI = 18 | 18  | OK |
+| 04 | Healthy max | height = 5'1", weight = 9 stone and 4.29 lb | BMI = 24 | 24 | OK |
+| 05 | Overweight min | height = 5'2", weight = 10 stone and 0.21 lb  | BMI = 25  | 25  | OK |
+| 06 | Overweight max | height = 5'2", weight = 11 stone and 6.28 lb | BMI = 29  | 29 | OK |
+| 05 | Obese1 min | height = 5'0", weight = 11 stone and 1.43 lb  | BMI = 30  | 30  | OK |
+| 06 | Obese1 max | height = 5'0", weight = 12 stone and 7.27 lb | BMI = 34  | 34 | OK |
+| 09 | Obese2 min | height = 5'1", weight = 13 stone and 3.41 lb | BMI = 35 | 35  | OK |
+| 10 | Obese2 max | height = 5'1", weight = 15 stone and 0.54 lb | BMI = 39  | 39 | OK |
+| 11 | Obese3 min | height = 5'0", weight = 14 stone and 9.47 lb | BMI = 40 | 40 | OK |
+| 12 | Obese3 max | height = 5'0", weight = 15 stone and 5.39 lb | BMI = 42 | 42 | OK |
 
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
