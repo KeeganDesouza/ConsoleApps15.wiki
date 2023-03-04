@@ -100,7 +100,7 @@ Shows the result of entering an invalid choice.
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 5'4", weight = 7 stone and 2.31 lb | BMI = 17 | 17  | OK |
-| 02 | Underweight max | height = 5'4", weight = 7 stone and 5.84 lb | BMI = 18 | 18 | OK |
+| 02 | Underweight max | height = 5'4", weight = 7 stone and 7 lb | BMI = 18 | 18 | OK |
 | 03 | Healthy min | height = 5'1", weight = 7 stone and 2.31 lb  | BMI = 18 | 18  | OK |
 | 04 | Healthy max | height = 5'1", weight = 9 stone and 4.29 lb | BMI = 24 | 24 | OK |
 | 05 | Overweight min | height = 5'2", weight = 10 stone and 0.21 lb  | BMI = 25  | 25  | OK |
