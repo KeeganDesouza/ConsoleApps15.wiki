@@ -160,4 +160,4 @@ Screen shots showing that the outstanding features are working.
 2. Improvement, could have added a loop to allow the user to run the Distance Converter again.
 3. limitations, due to using the given console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output and repeat.
 4. Extension could have created my own console.helpers to make the app more robust.
-5. Improvement, could have refactored my code to make it even more.
+5. Improvement, could have refactored my code even more.
