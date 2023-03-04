@@ -158,6 +158,6 @@ Screen shots showing that the outstanding features are working.
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvements, could have created an mobile app version of this Distance Converter.
 2. Improvement, could have added a loop to allow the user to run the Distance Converter again.
-3. limitations, due to using the given console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output and repeat.
+3. limitations, due to using the given console.helpers if a user entered a (-)subtracted number it would still carry on with the app, as oppose to other special characters which would give an Invalid output and repeat.
 4. Extension could have created my own console.helpers to make the app more robust.
 5. Improvement, could have refactored my code even more.
