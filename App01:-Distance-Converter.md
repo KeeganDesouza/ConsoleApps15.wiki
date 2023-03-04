@@ -151,13 +151,13 @@ Screen shots showing that the outstanding features are working.
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat  | Ok |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation it does not work with - numbers however special character input do get an error message & repeat. |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | mile -264000  |Used the consolehelpers to check for validation it does not work with (-)Subtracted numbers however special character input do get an error message & repeat. |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message & repeat |Ok|
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvements, could have created an mobile app version of this Distance Converter.
 2. Improvement, could have added a loop to allow the user to run the Distance Converter again.
-3. limitations, due to using dericks console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output and repeat.
+3. limitations, due to using the given console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output and repeat.
 4. Extension could have created my own console.helpers to make the app more robust.
-5. Improvement, could have refactored my code to make it even easier to understand.
+5. Improvement, could have refactored my code to make it even more.
