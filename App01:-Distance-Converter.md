@@ -41,7 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 *This is my own activity or use case diagram representing how my app is supposed to work.*
 ![Activity Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20chart.png)
 ### Class Diagram
-*Shows the class Diagram for my Distance converter.*
+*Shows the class Diagram for my Distance converter.*<br>
 ![Activity Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/Class%20Diagram1.jpg)
 
 ## Required Screen Shots
