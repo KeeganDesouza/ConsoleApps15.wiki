@@ -41,7 +41,8 @@ Only one of the the following features is required to achieve an outstanding app
 *This is my own activity or use case diagram representing how my app is supposed to work.*
 ![Activity Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20chart.png)
 ### Class Diagram
-*Unable to create class diagram for app01 due to issues with visual studio 2022.*
+*Shows the class Diagram for my Distance converter.*
+![Activity Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/Class%20Diagram1.jpg)
 
 ## Required Screen Shots
 ### Screen Shot 1
@@ -60,11 +61,7 @@ Screen shots showing that the outstanding features are working.
 ![Screen Shot](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Outstanding%20feature.png)
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
 
 ### Valid Black Box for Feet
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
