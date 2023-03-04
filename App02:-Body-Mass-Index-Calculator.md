@@ -47,7 +47,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *This shows the activity diagram summarising the program activities*
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20UML%20diagram.png)
 ### UML Class Diagram (10 Marks)
-*Unable to create class diagram for app01 due to issues with visual studio 2022.*
+*This shows my class diagram for the BMI app.*<br>
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/Class%20Diagram2.jpg)
+
 ## Testing
 ### Console Screen Shots
 *This are example screen shot(s) showing the application from start to finish*
@@ -113,13 +115,10 @@ Shows the result of entering an invalid choice.
 | 12 | Obese3 max | height = 5'0", weight = 15 stone and 5.39 lb | BMI = 42 | 42 | OK |
 
 
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvements, could have created an mobile app version of this BMI.
 2. Improvement, could have added a loop to allow the user to run the BMI again.
 3. limitations, due to using dericks console.helpers if a user entered a -5 it would still carry on with the app as oppose to other special characters which would give an Invalid output and repeat.
 4. Extension could have created my own console.helpers to make the app more robust.
-5. Improvement, could have refactored my code to make it even easier to understand.
+5. Improvement, could have refactored my code even more.
