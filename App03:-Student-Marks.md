@@ -35,22 +35,22 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ### Console Screen Shot
 ### Screen Shot 1
-Shows Inputting Student marks into student grades app.
+Shows Inputting Student marks into student grades app.<br>
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Input%20Marks.png)
 
 ### Screen Shot 2
-Shows Outputting Student marks into student grades app.
+Shows Outputting Student marks into student grades app.<br>
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Output%20Marks.png)
 
 ### Screen Shot 3
-Shows Outputting Stats(Mean, Min & Max) of student marks into student grades app.
+Shows Outputting Stats(Mean, Min & Max) of student marks into student grades app.<br>
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Output%20Stats.png)
 
 ### Screen Shot 4
-Shows Outputting Grade Profile of student into student grades app.
+Shows Outputting Grade Profile of student into student grades app.<br>
 
 ### Screen Shot 5
-Shows the output of entering invalid choice into student grades app.
+Shows the output of entering invalid choice into student grades app.<br>
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Invalid%20Choice.png)
 
 ### Screen Shot 6
@@ -63,8 +63,8 @@ Shows the error output of entering special characters(/, *,! etc)into student gr
 ![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Final%20unit%20test.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extensions, could have created an mobile app version of Student Grades.
+2. Improvement, could have added a loop to allow the user to run the student Grades app again.
+3. limitations, due to using the given Console.helpers if a user entered a (-)subtracted number it would still carry on with the app, as oppose to other special characters which would give an Invalid output and repeat.
+4. Extension could have created a pie chart for the web application.
+5. Extension, could have coded for Additional features such as giving the user to input a new students name and outputting it along with the other unique names.
