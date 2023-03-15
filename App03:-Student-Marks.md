@@ -25,9 +25,12 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+*This shows the activity diagram summarising the program activities*
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Uml%20Design.png)
+
 ### UML: Class Diagram 
-*to be inserted by the student*
+*This shows my class diagram for the Student Grade app.*<br>
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Class%20Diagram.png)
 ## Testing
 
 ### Console Screen Shot
@@ -36,7 +39,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+*This shows the unit testing passing all the test for App03.*<br>
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Final%20unit%20test.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
