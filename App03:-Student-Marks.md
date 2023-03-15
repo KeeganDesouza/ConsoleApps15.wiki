@@ -55,6 +55,7 @@ Shows the output of entering invalid choice into student grades app.<br>
 
 ### Screen Shot 6
 Shows the error output of entering special characters(/, *,! etc)into student grades app.
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Invalid%20Number.png)
 
 
 
