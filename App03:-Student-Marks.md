@@ -34,9 +34,29 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
+### Screen Shot 1
+Shows Inputting Student marks into student grades app.
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Input%20Marks.png)
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+### Screen Shot 2
+Shows Outputting Student marks into student grades app.
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Output%20Marks.png)
+
+### Screen Shot 3
+Shows Outputting Stats(Mean, Min & Max) of student marks into student grades app.
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Output%20Stats.png)
+
+### Screen Shot 4
+Shows Outputting Grade Profile of student into student grades app.
+
+### Screen Shot 5
+Shows the output of entering invalid choice into student grades app.
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Invalid%20Choice.png)
+
+### Screen Shot 6
+Shows the error output of entering special characters(/, *,! etc)into student grades app.
+
+
 
 ### Results of Unit Testing
 *This shows the unit testing passing all the test for App03.*<br>
