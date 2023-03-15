@@ -48,6 +48,7 @@ Shows Outputting Stats(Mean, Min & Max) of student marks into student grades app
 
 ### Screen Shot 4
 Shows Outputting Grade Profile of student into student grades app.<br>
+![BMI Calculator](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/APP03%20Gradeprofile.png)
 
 ### Screen Shot 5
 Shows the output of entering invalid choice into student grades app.<br>
