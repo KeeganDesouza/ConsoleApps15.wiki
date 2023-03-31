@@ -50,6 +50,10 @@ The user can:-
 ### Screenshot #6: Add Comment
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Add%20Comment.png)
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Add%20Comment%202.png)
+### Screenshot #7: Like Posts
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Like%20Posts.png)
+### Screenshot #7: Unlike Posts
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Unlike%20Posts.png)
 
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
