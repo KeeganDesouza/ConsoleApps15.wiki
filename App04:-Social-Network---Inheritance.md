@@ -60,7 +60,7 @@ The user can:-
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 1 |Remove Post  | Enter "0" in remove post ID prompt |Error Number must be between 1 and 1+|Number must be between 1 and 1+|
+| 1 |Remove Post  | Enter "0" in remove post ID prompt |Error Number must be between 1 and 1+|Number must be between 1 and 1+| Works
 | 2 | |  |||
 | 3 | |  |||
 | 4 | |  |||
