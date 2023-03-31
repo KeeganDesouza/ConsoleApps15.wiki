@@ -60,7 +60,7 @@ The user can:-
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 1 |Remove Post  |  |||
+| 1 |Remove Post  | Enter "0" to remove post ID prompt |0||
 | 2 | |  |||
 | 3 | |  |||
 | 4 | |  |||
