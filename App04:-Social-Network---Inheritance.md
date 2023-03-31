@@ -33,10 +33,9 @@ The user can:-
 10. Save posts in a database
 ## Design
 ### UML: Use Case Diagram 
-*to be inserted by the student*
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20UML%20Diagram.png)
 ### UML: Class Diagram
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20Diagram.png)
 ## Testing
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
