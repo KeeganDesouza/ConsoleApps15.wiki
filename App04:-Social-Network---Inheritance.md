@@ -60,7 +60,13 @@ The user can:-
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 1 |  |  |||
+| 1 |Remove Post  |  |||
+| 2 | |  |||
+| 3 | |  |||
+| 4 | |  |||
+| 5 | |  |||
+| 6 | |  |||
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
