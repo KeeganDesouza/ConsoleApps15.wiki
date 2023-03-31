@@ -61,9 +61,9 @@ The user can:-
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 1 |Remove Post  | Enter "0" in remove post ID prompt |Error Number must be between 1 and ListLENGHT|Number must be between 1 and 5| Works
-| 2 | |  |||
-| 3 | |  |||
-| 4 | |  |||
+| 2 |Main Menu |  |||
+| 3 |Like Posts |  |||
+| 4 |DisLike Posts |  |||
 | 5 | |  |||
 | 6 | |  |||
 
