@@ -38,7 +38,7 @@ The user can:-
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20Diagram.png)
 ## Testing
 ### Screenshot: Post Message
-![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20Diagram.png)
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Post%20Image.png)
 
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
