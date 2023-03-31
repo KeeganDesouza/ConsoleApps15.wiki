@@ -68,8 +68,8 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Limitation cannot add real image files such as (JPEGs,png etc).
-2. Improvement Should have created web application Interface for this Social network application.
-3. limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation cannot add real digital image files such as (JPEGs,png etc).
+2. Improvement Should have created web application Interface for this application.
+3. Extension could have added further feature such as Display by date for easier search of posts.
+4. Improvements I could have refactored the code even more especially the like and dislike buttons I could have put them together and used if statements to allow the user to choose whether they want to like or dislike the post rather than creating two private method. 
+5. Extension could have added a code to help Save posts in a database however due to the lack of knowledge I wasn't able to.
