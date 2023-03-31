@@ -68,8 +68,8 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. Limitation cannot add real image files such as (JPEGs,png etc).
+2. Improvement Should have created web application Interface for this Social network application.
+3. limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
