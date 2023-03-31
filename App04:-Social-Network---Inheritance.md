@@ -37,10 +37,14 @@ The user can:-
 ### UML: Class Diagram
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Class%20Diagram.png)
 ## Testing
-### Screenshot: Post Message
+### Screenshot #1: Post Message
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Post%20Image.png)
-### Screenshot: Post Image
+### Screenshot #2: Post Image
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Post%20Image.png)
+### Screenshot #3: Remove Post
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Remove%20Post.png)
+### Screenshot #4: Display All Post
+![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Display%20all%20Posts.png)
 
 *Just add a screen shot of the 9 features listed*
 ### Black Box Testing
