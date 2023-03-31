@@ -64,7 +64,7 @@ The user can:-
 | 2 |Main Menu |Enter "10" for choice  |Prompt: Number must be between 1 and 9|Number must be between 1 and 9|Works
 | 3 |Like Posts |Enter "-" in post ID Like prompt|Invalid Number|INVALID NUMBER!|Works
 | 4 |Dislike Posts |Enter "-0" in post ID Like prompt  |Number must be between 1 and ListLENGHT|Number must be between 1 and 2|Works
-| 5 |Add Comment |Enter "A" in post ID comment|||
+| 5 |Add Comment |Enter "A" in post ID comment|Invalid Number|INVALID NUMBER!|Works
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
