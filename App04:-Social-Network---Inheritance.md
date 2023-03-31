@@ -62,7 +62,7 @@ The user can:-
 |:---:|-----|------|------|------|------|
 | 1 |Remove Post  | Enter "0" in remove post ID prompt |Error Number must be between 1 and ListLENGHT|Number must be between 1 and 5| Works
 | 2 |Main Menu |Enter "10" for choice  |Prompt: Number must be between 1 and 9|Number must be between 1 and 9|Works
-| 3 |Like Posts |Enter "-" in post ID Like prompt|||
+| 3 |Like Posts |Enter "-" in post ID Like prompt|Invalid Number|INVALID NUMBER!|
 | 4 |Dislike Posts |  |||
 | 5 |Display By Author |  |||
 | 6 | |  |||
