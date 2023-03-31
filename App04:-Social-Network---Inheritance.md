@@ -57,9 +57,8 @@ The user can:-
 ### Screenshot #9: Quit
 ![Class Diagram](https://github.com/KeeganDesouza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Quit.png)
 
-*Just add a screen shot of the 9 features listed*
 ### Black Box Testing
-*NONE*
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
